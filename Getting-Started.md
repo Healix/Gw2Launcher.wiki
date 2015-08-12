@@ -3,7 +3,7 @@ Click the add account button to create your first account. To create future acco
 ## Account Settings
 #### Settings / General
 ###### Windows user account
-For your first account, you can leave this blank to use the account you're currently logged in to. For future accounts however, you'll need to use a unique account if you want GW2 to use different settings (including the remembered login). If you need to create an account, simply type in a new name. You'll be asked if you want to create the account. Note that account management functions will require administrative access to execute.
+For your first account, you can leave this blank to use the account you're currently logged in to. For future accounts however, you'll need to use a unique user account if you want GW2 to use different settings (including the remembered login). If you need to create a user account, simply type in a new name. You'll be asked if you want to create the user now, or you can choose to do so manually through Windows later. Note that account management functions will require administrative access to execute.
 
 #### Settings / Local.dat
 Select the Local.dat file you want to use with this account. If you already have one, choose to move it.
