@@ -1,0 +1,1 @@
+Simply delete the executable and the folder containing your settings, %appdata%/Gw2Launcher
