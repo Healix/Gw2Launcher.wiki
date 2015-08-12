@@ -1,4 +1,3 @@
-# Getting Started
 Click the add account button to create your first account. To create future accounts, either right click one of the buttons to bring up the menu, or hold ALT to show the add account button.
 
 ## Account Settings
