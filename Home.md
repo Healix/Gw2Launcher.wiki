@@ -6,3 +6,6 @@ Simply [download](https://github.com/Healix/Gw2Launcher/blob/master/Gw2Launcher/
 ## Basics
 * [Getting Started](https://github.com/Healix/Gw2Launcher/wiki/Getting-Started)
 * [Tools](https://github.com/Healix/Gw2Launcher/wiki/Tools)
+
+## Preview
+![Preview](https://github.com/Healix/Gw2Launcher/wiki/images/preview.jpg)
