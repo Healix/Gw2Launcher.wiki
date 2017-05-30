@@ -6,6 +6,10 @@ CoherentUI, the in-game web browser used for the trading post, may create tempor
 Select the option to delete cache folders under tools to manually delete these folders, or to setup automatic deletion. Note that these files are temporary and can safely be deleted.
 
 ## Hidden users
-Additional user accounts are required to use individual settings on multiple simultaneously active accounts. If you've setup users for just this purpose, you may want to hide them from the system, as they will be displayed on any login screens.
+If you've created users specifically for GW2, you may want to hide them from the system to prevent them from being show when not needed. This tool will automatically enable and disable the accounts of your choosing when the program is started and exited. Note that disabled users cannot be used and that administrator access is required to setup this option.
 
-Select the option to hide user accounts under tools to choose the users that you want to hide. These accounts will be disabled when the program is exited and enabled when the program starts. Disabled users will not be able to be logged in to. Note that administrator access is required to setup this option.
+## Asset server proxy
+Creates a local asset server to be used when patching. This allows you to see what is being requested, as well as caching files to prevent multiple accounts from downloading the same ~30 MB each. By default, multiple remote asset servers will be connected to and the fastest will be prioritized. If the -assetsrv option has been set however, it will be used.
+
+## Support
+Shortcuts for diagnostics, repairing and the selection of login and asset servers.
