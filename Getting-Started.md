@@ -17,3 +17,6 @@ On your first launch of each unique Local.dat file, you will be asked if you wan
 ## Recommended tools
 #### Asset server proxy
 Each Local.dat file needs to be updated with every patch. By using the asset proxy, these files will be cached, preventing you from downloading the same ~30 MB update multiple times. Which asset servers you're actually using will also be prioritized based on their performance.
+
+#### Delete cache folders
+GW2 will create a gw2cache folder in %temp% every time its web browser is initialized, which can happen multiple times per launch. This can quickly add up to a lot of wasted space. Enabling this tool will automatically delete any unused caches when launching the game.
