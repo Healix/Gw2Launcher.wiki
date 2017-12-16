@@ -16,4 +16,4 @@ On your first launch of each unique Local.dat file, you will be asked if you wan
 
 ## Recommended tools
 #### Asset server proxy
-Each Local.dat file needs to be updated with every patch. By using the asset proxy, updates will be cached, preventing you from having to download the same thing multiple times.
+Each Local.dat file needs to be updated with every patch. By using the asset proxy, these files will be cached, preventing you from downloading the same ~30 MB update multiple times.
