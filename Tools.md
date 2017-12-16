@@ -13,3 +13,11 @@ Creates a local asset server to be used when patching. This allows you to see wh
 
 ## Support
 Shortcuts for diagnostics, repairing and the selection of login and asset servers.
+
+## Background patching
+Pre-downloads patches in the background to reduce the time it takes to update. When a new build is available, you can continue playing while it downloads at the same time. 
+
+Note that GW2's download speed is limited due to how it works, and although it's not actually having to download anything from the net, it can still drop below 1 MB/s when it's dealing with hundreds of 1 KB files.
+
+## Shortcuts
+Shortcuts for accounts can be created by dragging an account to your desktop or by right clicking it > All/Selected > Create desktop shortcut. Multiple accounts can also be added to a single shortcut by repeating "-l:uid:#", where # is the ID of the account, which can be found under its statistics. GW2's command line options can also be used with these shortcuts, which will simply be passed when launching.
