@@ -14,7 +14,7 @@ CoherentUI, the in-game web browser used for the trading post, may create tempor
 Select the option to delete cache folders under tools to manually delete these folders, or to setup automatic deletion. Note that these files are temporary and can safely be deleted.
 
 ## Hidden users
-If you've created users specifically for GW2, you may want to hide them from the system to prevent them from being show when not needed. This tool will automatically enable and disable the accounts of your choosing when the program is started and exited. Note that disabled users cannot be used and that administrator access is required to setup this option.
+If you've created users specifically for GW2, you may want to hide them from the system to prevent them from being shown when not needed. This tool will automatically enable and disable the accounts of your choosing when the program is started and exited. Note that disabled users cannot be used and that administrator access is required to setup this option.
 
 ## Screenshots
 The screenshot tool can be enabled to rename screenshots as they're taken and/or convert BMP screenshots to either a JPG or PNG. By default, GW2 saves screenshots in a lower quality JPG format. To make GW2 save screenshots as BMP, enable it under the launch options, either under the specific account, or for all accounts under the settings.
