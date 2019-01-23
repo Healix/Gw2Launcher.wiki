@@ -2,6 +2,8 @@
 Click the add account button to create your first account. To create future accounts, either right click one of the buttons to bring up the menu, or hold ALT to show the add account button.
 
 ## Account Settings
+Settings that are specific to an account can be accessed by right clicking the account and selecting Edit.
+
 #### General
 ###### Identifier / account or display name
 Enter anything you want to identify this account. It's only used for display purposes.
