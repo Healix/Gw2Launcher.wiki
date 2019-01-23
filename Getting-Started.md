@@ -8,6 +8,10 @@ Settings that are specific to an account can be accessed by right clicking the a
 ###### Identifier / account or display name
 Enter anything you want to identify this account. It's only used for display purposes.
 
+***
+
+**Notice:** The convenience build released on January 23, 2019 defaults to using new files, allowing you to quickly create new accounts without having to specify a Local.dat or GFXSettings.xml file.
+
 #### Local.dat
 Specify the Local.dat file you want to use for the account. If nothing is set, the default file will be used as long as it's not already linked with an account, otherwise a new one will be created.
 
@@ -15,6 +19,8 @@ Note that Local.dat is where your email/password is stored, as well as other har
 
 #### Local.dat / Graphics
 Specify the GFXSettings.xml file you want to use for the account. If nothing is set, the default file will be used as long as it's not already linked with an account, otherwise a new one will be created with the same settings as the default.
+
+***
 
 ## Settings
 Settings for Gw2Launcher and settings that affect all accounts can be accessed by right clicking any account and selecting Settings.
