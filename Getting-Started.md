@@ -37,3 +37,6 @@ Each Local.dat file needs to be updated with every patch. By using the asset pro
 
 #### Delete cache folders
 GW2 will create a gw2cache folder in %temp% every time its web browser is initialized, which can happen multiple times per launch. This can quickly add up to a lot of wasted space. Enabling this tool will automatically delete any unused caches when launching the game.
+
+#### Screenshots
+Tired of the 999 limit, low quality JPEGs or uncompressed bitmaps? The screenshots tool can be found under Settings > Tools, and be used to rename screenshots and/or convert them as they're taken to either higher (or even lower) quality JPEGs or lossless PNGs.
