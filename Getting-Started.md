@@ -9,12 +9,12 @@ Settings that are specific to an account can be accessed by right clicking the a
 Enter anything you want to identify this account. It's only used for display purposes.
 
 #### Local.dat
-Specify the Local.dat file you want to use for the account. If nothing is set, it will default to the one normally used by Guild Wars 2. For your first account, feel free to use the default, but for each additional account, you will want to either copy an existing file or create a new one. I recommend starting with a new one, as Local.dat can bloat with every patch - a clean file is around 20 MB.
+Specify the Local.dat file you want to use for the account. If nothing is set, the default file will be used as long as it's not already linked with an account, otherwise a new one will be created.
 
 Note that Local.dat is where your email/password is stored, as well as other hardware-related settings and a total list of all files.
 
 #### Local.dat / Graphics
-Specify the GFXSettings.xml file you want to use for the account. If nothing is set, it will default to the one normally used by Guild Wars 2.
+Specify the GFXSettings.xml file you want to use for the account. If nothing is set, the default file will be used as long as it's not already linked with an account, otherwise a new one will be created with the same settings as the default.
 
 ## Settings
 Settings for Gw2Launcher and settings that affect all accounts can be accessed by right clicking any account and selecting Settings.
@@ -28,7 +28,7 @@ For the alternative, enable the "automatically login on the launcher" option, an
 
 Click the account's button to launch the account. If you have not yet set the path to GW2, you will be prompted to do so now. To change the settings, right click an account button or the tray icon to bring up the menu.
 
-On your first launch of each unique Local.dat file, you will be asked if you want to launch the game normally to modify your settings. This is required if you need to change the email/password remembered on the launcher, as well as a few other local settings. Note that Guild Wars 2 is in read-only mode when its sharing access to its files and thus cannot save any changes you make to its local settings. To launch an account normally in the future, right click it > Selected > Launch (normal). By default, accounts are started in shared mode, which allows multiple accounts to be opened simultaneously.
+On your first launch of each unique Local.dat file, you will be asked if you want to launch the game normally to modify your settings. Note that launching normally is required in order to make changes, such as choosing to remember your email/password or enabling auto-play. To launch an account normally later on, right click it > Selected > Launch (normal). By default, accounts are started in shared mode, which allows multiple accounts to be opened simultaneously.
 
 ## Recommended tools
 These tools can be found under the Tools menu by right clicking any account.
