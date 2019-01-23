@@ -17,8 +17,8 @@ Specify the GFXSettings.xml file you want to use for the account. If nothing is 
 ## Settings
 Settings for Gw2Launcher and settings that affect all accounts can be accessed by right clicking any account and selecting Settings.
 
-#### Automatically going to character select
-As of January 22, 2019, the -email and -password options have been disabled, meaning it's no longer possible to skip the launcher and head directly to character select.
+#### Automatically login to character select
+As of January 22, 2019, the -email and -password options have been disabled, meaning it's no longer possible to skip the launcher and go directly to character select.
 
 For the alternative, enable the "automatically login on the launcher" option, and on the launcher, check the auto-play box. This will effectively automatically login on the launcher once it loads, then go to character select after a 5s delay.
 
