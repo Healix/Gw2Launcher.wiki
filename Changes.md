@@ -1,3 +1,9 @@
+### January 23
+- The option to automatically login to character select has been disabled
+- Accounts launched without a Local.dat or GFXSettings.xml file will now default to creating a new file if the one normally used by GW2 isn't already linked to an account (previously the default file would be used)
+
+***
+
 ### December 24, Build 4130 | release 5
 
 ##### UI 
