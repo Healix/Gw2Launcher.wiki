@@ -39,7 +39,7 @@ The alternative is enabling the "automatically login on the launcher" option, an
 ***
 
 ### Two-factor authentication
-**Warning**: SMS logins are throttled - launching multiple SMS-enabled accounts with too quickly may cause them to fail to login.
+**Warning**: SMS logins are throttled - launching multiple SMS-enabled accounts too quickly may cause them to fail to login.
 
 Gw2Launcher has built-in support for using an authenticator, which can be used to automatically handle the authorization of your IP. These features can be configured under the security tab. Note that authorization must be additionally configured under the global settings in order to use it.
 
