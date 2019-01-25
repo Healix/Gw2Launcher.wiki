@@ -34,7 +34,7 @@ To configure the GFXSettings.xml file to use, select the Graphics under the Loca
 ### Automatically logging in directly to the character select
 As of January 22, 2019, the -email and -password options have been disabled, meaning it's no longer possible to skip the launcher and go directly to the character select.
 
-The alternative is enabling the "automatically login on the launcher" option, and on the launcher, checking the auto-play box. This will effectively automatically login once it loads, then load the character select after a 5s delay.
+The alternative is enabling the "automatically login on the launcher" option, and checking the auto-play box on the launcher. This will effectively automatically login if the email/password has been remembered, then start the game after a 5s delay.
 
 ***
 
