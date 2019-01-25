@@ -18,7 +18,7 @@ By default, Local.dat and GFXSettings.xml will be automatically handled for you.
 ### Local.dat
 Local.dat is the file that notably contains your email/password, so each account that you want to have remembered will needs its own file. This file also contains your local settings (such as graphics and sound), as well as the manifests used for patching.
 
-**Note**: Each Local.dat file will need to patched with every update, as it contains the patch manifests.
+**Note**: Each Local.dat file will need to be patched with every update, as it contains the patch manifests. Patching each Local.dat file will be automatically handled under normal circumstances.
 
 To configure the Local.dat file to use, select the Local.dat tab and browse for one. You may choose to either use one from an existing account, an existing file or can create a new one.
 
@@ -57,6 +57,16 @@ Before launching an account, you must set the location of Gw2.exe/Gw2-64.exe.
 Clicking an account will cause it to launch. If you have not yet set the location of Gw2.exe, you will be prompted to do so now.
 
 On your first launch of a new Local.dat file, you will be asked if you want to launch the game normally to modify your settings. If you need to change anything, notably the email/password that is remembered by the launcher, select yes. If you want to launch an account normally at a later time, right click that account and select launch (normal) under the selected menu.
+
+***
+
+## Updating
+
+Gw2Launcher will automatically handle patching the client and each Local.dat file under normal circumstances. There is an option to check for a new build prior to launching, but this is not required since Gw2Launcher can detect if the game crashed due to requiring a patch.
+
+#### "Download failed!"
+
+If an account is launched with an outdated Local.dat file, a "download failed!" message will be shown on the launcher. Right click this account and choose to update it under the selected menu, or you can choose "launch (normal)" if you plan to change any settings.
 
 ***
 
