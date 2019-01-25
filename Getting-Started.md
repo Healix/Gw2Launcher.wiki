@@ -1,48 +1,78 @@
 ## Adding an account
-Click the add account button to create your first account. To create future accounts, either right click one of the buttons to bring up the menu, or hold ALT to show the add account button.
+Click the "add account" button to create your first account. 
 
-## Account Settings
-Settings that are specific to an account can be accessed by right clicking the account and selecting Edit.
-
-#### General
-###### Identifier / account or display name
-Enter anything you want to identify this account. It's only used for display purposes.
+The "add account" button will be hidden once the first account has been created. To create additional accounts, you can either hold the ALT key to see the button again, or can right click any account to bring up the menu.
 
 ***
 
-**Notice:** The convenience build released on January 23, 2019 defaults to using new files, allowing you to quickly create new accounts without having to specify a Local.dat or GFXSettings.xml file.
+## Configuring an account
+Settings that are specific to the account will be shown after choosing to add an account. To access these settings later, right click the account and select edit.
 
-#### Local.dat
-Specify the Local.dat file you want to use for the account. If nothing is set, the default file will be used as long as it's not already linked with an account, otherwise a new one will be created.
+### Required account settings
+You're only required to give the account a name. Note that this name will only be used to reference the account, so you should name it something you can relate it to, such as the account's display name or email.
 
-Note that Local.dat is where your email/password is stored, as well as other hardware-related settings and a total list of all files.
+***
 
-#### Local.dat / Graphics
-Specify the GFXSettings.xml file you want to use for the account. If nothing is set, the default file will be used as long as it's not already linked with an account, otherwise a new one will be created with the same settings as the default.
+By default, Local.dat and GFXSettings.xml will be automatically handled for you. These files should only be changed if you want to customize how an account will work, such as sharing its graphics settings with other accounts.
+
+### Local.dat
+Local.dat is the file that notably contains your email/password, so each account that you want to have remembered will needs its own file. This file also contains your local settings (such as graphics and sound), as well as the manifests used for patching.
+
+**Note**: Each Local.dat file will need to patched with every update, as it contains the patch manifests.
+
+To configure the Local.dat file to use, select the Local.dat tab and browse for one. You may choose to either use one from an existing account, an existing file or can create a new one.
+
+**Note**: If you need to change any of the settings stored in Local.dat, the account must be launched in normal mode by right clicking the account and choosing "launch (normal)" under the selected menu.
+
+### GFXSettings.xml
+GFXSettings.xml is the file that contains most of the available graphics settings.
+
+To configure the GFXSettings.xml file to use, select the Graphics under the Local.dat tab and browse for one. You may choose to either use one from an existing account, an existing file or can create a new one. You may also modify the graphics settings here, or load one of the presets.
+
+***
+
+### Automatically logging in directly to the character select
+As of January 22, 2019, the -email and -password options have been disabled, meaning it's no longer possible to skip the launcher and go directly to the character select.
+
+The alternative is enabling the "automatically login on the launcher" option, and on the launcher, checking the auto-play box. This will effectively automatically login once it loads, then load the character select after a 5s delay.
+
+***
+
+### Two-factor authentication
+**Warning**: SMS logins are throttled - launching multiple SMS-enabled accounts with too quickly may cause them to fail to login.
+
+Gw2Launcher has built-in support for using an authenticator, which can be used to automatically handle the authorization of your IP. These features can be configured under the security tab. Note that authorization must be additionally configured under the global settings in order to use it.
 
 ***
 
 ## Settings
-Settings for Gw2Launcher and settings that affect all accounts can be accessed by right clicking any account and selecting Settings.
+Settings for Gw2Launcher and settings that apply to all accounts can be configured by right clicking any account and selecting settings.
 
-#### Automatically login to character select
-As of January 22, 2019, the -email and -password options have been disabled, meaning it's no longer possible to skip the launcher and go directly to character select.
+### Required settings
+Before launching an account, you must set the location of Gw2.exe/Gw2-64.exe.
 
-For the alternative, enable the "automatically login on the launcher" option, and on the launcher, check the auto-play box. This will effectively automatically login on the launcher once it loads, then go to character select after a 5s delay.
+***
 
-## Launching
+## Launching an account
+Clicking an account will cause it to launch. If you have not yet set the location of Gw2.exe, you will be prompted to do so now.
 
-Click the account's button to launch the account. If you have not yet set the path to GW2, you will be prompted to do so now. To change the settings, right click an account button or the tray icon to bring up the menu.
+On your first launch of a new Local.dat file, you will be asked if you want to launch the game normally to modify your settings. If you need to change anything, notably the email/password that is remembered by the launcher, select yes. If you want to launch an account normally at a later time, right click that account and select launch (normal) under the selected menu.
 
-On your first launch of each unique Local.dat file, you will be asked if you want to launch the game normally to modify your settings. Note that launching normally is required in order to make changes, such as choosing to remember your email/password or enabling auto-play. To launch an account normally later on, right click it > Selected > Launch (normal). By default, accounts are started in shared mode, which allows multiple accounts to be opened simultaneously.
+***
 
 ## Recommended tools
-These tools can be found under the Tools menu by right clicking any account.
-#### Asset server proxy
-Each Local.dat file needs to be updated with every patch. By using the asset proxy, these files will be cached, preventing you from downloading the same ~30 MB update multiple times. Which asset servers you're downloading from will also be prioritized based on their performance.
+Tools can be found under the menu by right clicking any account.
+### Asset server proxy
+Each Local.dat file needs to be updated with every patch. By using the asset proxy, these files will be cached, preventing you from having to download the same ~30 MB update each time. Which servers you're downloading from will also be automatically prioritized based on their performance.
 
-#### Delete cache folders
-GW2 will create a gw2cache folder in %temp% every time its web browser is initialized, which can happen multiple times per launch. This can quickly add up to a lot of wasted space. Enabling this tool will automatically delete any unused caches when launching the game.
+**Advanced**: The proxy server is capable of throttling your download speed or forcing a secure connection if you have problems patching normally.
 
-#### Screenshots
-Tired of the 999 limit, low quality JPEGs or uncompressed bitmaps? The screenshots tool can be found under Settings > Tools, and be used to rename screenshots and/or convert them as they're taken from BMPs to either higher (or even lower) quality JPEGs or lossless PNGs.
+***
+
+### Delete cache folders
+Caches will be created every time Guild Wars 2 initializes its web browser, which is used by the launcher and the Black Lion Trading Company. This can quickly add up to a lot of wasted space. Enabling this tool will automatically delete any unused caches when launching the game.
+
+***
+
+### Screenshots
+Tired of the 999 limit, low quality JPEGs or uncompressed bitmaps? The screenshots tool can be found under tools tab of the settings and be used to rename screenshots and/or convert them as they're taken. Bitmaps can be converted to either higher (or even lower) quality JPEGs or lossless PNGs.
