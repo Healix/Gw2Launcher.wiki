@@ -1,4 +1,4 @@
-### February 24, 2019, Build 4577 | release 6
+### February 24, 2019, Build 4579 | release 6
 
 ##### UI
 - The icon for Gw2Launcher has been changed to prevent confusing it and GW2
