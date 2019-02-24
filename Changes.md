@@ -1,8 +1,48 @@
-### January 23
-- The option to automatically login to character select has been disabled
-- Accounts launched without a Local.dat or GFXSettings.xml file will now default to creating a new file if the one normally used by GW2 isn't already linked to an account (previously the default file would be used)
+### February 24, 2019, Build 4577 | release 6
+
+##### UI
+- The icon for Gw2Launcher has been changed to prevent confusing it and GW2
+- It is now easier to click outside of the account area to clear your selection
+- Accounts can now be sorted in a custom order - when enabled, drag accounts to move them
+- The account and settings window can now be resized vertically and will have it saved
+
+##### Settings
+- The action when clicking an inactive account can now be configured to either launch it, or launch it normally (one account at a time)
+- Added an option to highlight the last active account that had its window focused
+- Added an option to change the icon displayed by the client window to the account's icon
+- A warning will now be displayed when selecting Gw2.exe from Program Files, which will also offer to fix it by giving permission to the Guild Wars 2 folder
+- With the new Gw2Launcher icon, you can now select to use the default Guild Wars 2 icon when creating shortcuts
+Launching
+- The number of simultaneous active accounts can now be limited
+- A delay can now be set when launching multiple accounts, either by a specific amount of seconds, or until the previous account has loaded the game (character select)
+- Accounts can now be launched using their own executable path, which will reduce load times by preventing CoherentUI from being copied on every launch and allow for individual accounts to use custom DLLs
+
+##### Accounts
+- A color and icon can now be assigned to an account, which are primarily used by the account bar
+- A dialog will now be shown to help with choosing a Local.dat and/or GFXSettings.xml file when one hasn't been selected
+  ##### Automatically login to character select
+  - With the ability to bypass the launcher disabled, this option has been changed and can be used by accounts with or without their credentials remembered
+  - Stored credentials can now be automatically entered into the launcher
+  - The launcher can now "play" immediately after logging in
+  ##### Windowed mode
+  - You can now select to have the bounds saved by moving or resizing the window itself
+  - You can now select to prevent changes to the window, where any attempt to move or resize it will be blocked
+  - The window can now be shown on top of other windows
+
+##### Account bar
+- The account bar displays accounts in a taskbar or list format and can be enabled under the tools section of the settings
+- The top/left of the bar can be dragged to move it, while the bottom/right can be used to resize it
+- Settings for the bar can be accessed by right-clicking the top/left of the bar or any empty area
+- By default, the bar is set to a vertical list format as an overlay and will show all accounts ordered by when they were started and grouped by whether they're active or not
+
+##### Fixes
+- Accounts will now be assigned their own temporary folders to prevent overlapping  the cache folders used by CoherentUI
+- Fixed a Windows lock when dragging a shortcut and opening the start menu, then dropping it on Gw2Launcher
+- Fixed a crash caused by an unexpected amount of low level dailies
+
 
 ***
+
 
 ### December 24, Build 4130 | release 5
 
@@ -20,7 +60,7 @@
 - A virtual path can now be configured to change the path shown by the game, which is mainly seen when taking screenshots
   ##### Advanced
   - The process priority and processor affinity of launched accounts can now be configured
-  - Added an option to prioritze CoherentUI, potentially improving the frame rate of the BLTC when under load
+  - Added an option to prioritize CoherentUI, potentially improving the frame rate of the BLTC when under load
 
 ##### Tools
 - A tools section has been added to the settings, which includes the pre-existing option to delete cache files
