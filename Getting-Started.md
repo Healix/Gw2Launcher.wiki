@@ -11,37 +11,39 @@ Settings that are specific to the account will be shown after choosing to add an
 ### Required account settings
 You're only required to give the account a name. Note that this name will only be used to reference the account, so you should name it something you can relate it to, such as the account's display name or email.
 
+If no Local.dat or GFXSettings.xml file is selected, you will be prompted with a few options to help automatically set it up for you.
+
 ***
 
-By default, Local.dat and GFXSettings.xml will be automatically handled for you. These files should only be changed if you want to customize how an account will work, such as sharing its graphics settings with other accounts.
-
 ### Local.dat
-Local.dat is the file that notably contains your email/password, so each account that you want to have remembered will needs its own file. This file also contains your local settings (such as graphics and sound), as well as the manifests used for patching.
+Local.dat is the file that notably contains your email/password, so each account that you want to have remembered by the launcher will needs its own file. This file also contains your local settings (such as graphics and sound), as well as the manifests used for patching.
 
-**Note**: Each Local.dat file will need to be patched with every update, as it contains the patch manifests. Patching each Local.dat file will be automatically handled under normal circumstances.
+**Note**: Each Local.dat file will need to be patched with every update, as it contains the patch manifests. Patching each Local.dat file will be automatically handled under normal circumstances, or can be done manually by right clicking the account > selected > update.
 
-To configure the Local.dat file to use, select the Local.dat tab and browse for one. You may choose to either use one from an existing account, an existing file or can create a new one.
+**Note**: If you've enabled Gw2Launcher to automatically enter your email/password, you can choose to use a shared Local.dat file, which will avoid the problem of having to update each one.
+
+To configure the Local.dat file to use, select the Local.dat tab and browse for one. You may choose to either use one from an existing account, an existing file or you can create a new one.
 
 **Note**: If you need to change any of the settings stored in Local.dat, the account must be launched in normal mode by right clicking the account and choosing "launch (normal)" under the selected menu.
 
 ### GFXSettings.xml
 GFXSettings.xml is the file that contains most of the available graphics settings.
 
-To configure the GFXSettings.xml file to use, select the Graphics under the Local.dat tab and browse for one. You may choose to either use one from an existing account, an existing file or can create a new one. You may also modify the graphics settings here, or load one of the presets.
+To configure the GFXSettings.xml file to use, select the Graphics under the Local.dat tab and browse for one. You may choose to either use one from an existing account, an existing file or you can create a new one. You may also modify the graphics settings here, or load one of the presets.
 
 ***
 
 ### Automatically logging in directly to the character select
 As of January 22, 2019, the -email and -password options have been disabled, meaning it's no longer possible to skip the launcher and go directly to the character select.
 
-The alternative is enabling the "automatically login on the launcher" option, and checking the auto-play box on the launcher. This will effectively automatically login if the email/password has been remembered, then start the game after a 5s delay.
+As an alternative, Gw2Launcher can now automatically enter your email/password into the launcher and login, and/or automatically start the game. This has been split into two options so that accounts may automatically "play" regardless of whether the credentials are stored by Gw2Launcher or the launcher itself.
 
 ***
 
 ### Two-factor authentication
-**Warning**: SMS logins are throttled - launching multiple SMS-enabled accounts too quickly may cause them to fail to login.
+**Warning**: Logins are throttled; more so for accounts with SMS - launching too many accounts within a short timespan may cause them to fail to login.
 
-Gw2Launcher has built-in support for using an authenticator, which can be used to automatically handle the authorization of your IP. These features can be configured under the security tab. Note that authorization must be additionally configured under the global settings in order to use it.
+Gw2Launcher has built-in support for using an authenticator, which can be used to automatically handle the authorization of your IP. These features can be configured under the security tab; account authorization is required. Note that network authorization must be additionally configured under the global settings to enable it.
 
 ***
 
@@ -51,12 +53,18 @@ Settings for Gw2Launcher and settings that apply to all accounts can be configur
 ### Required settings
 Before launching an account, you must set the location of Gw2.exe/Gw2-64.exe.
 
+### Recommended settings
+#### Localized account execution
+When multiple accounts are launched, CoherentUI is copied up to 2 times per launch. If too many copies are wanted simultaneously, there's a chance that it could fail and cause it to crash. To prevent this, this option gives each account its own executable path with its own copy of the bin folder. This has several other advantages, such as saving space, reducing the initial load time and allowing each individual account to have its own DLLs if desired. This option can be found under settings > general > launching.
+
+**Note**: Each account will add roughly 14 MB to your Guild Wars 2 folder, rather than 50-100 MB to your cache folder. If you check this folder, you will notice copies of Gw2.dat and other files, but these are virtual files and don't actually take up any extra space, with the exception of some of the DLLs located in the bin folder.
+
 ***
 
 ## Launching an account
 Clicking an account will cause it to launch. If you have not yet set the location of Gw2.exe, you will be prompted to do so now.
 
-On your first launch of a new Local.dat file, you will be asked if you want to launch the game normally to modify your settings. If you need to change anything, notably the email/password that is remembered by the launcher, select yes. If you want to launch an account normally at a later time, right click that account and select launch (normal) under the selected menu.
+On your first launch of a new Local.dat file, you will be asked if you want to launch the game normally to modify your settings. If you need to change anything, notably the email/password that is remembered by the launcher, select yes. If you want to launch an account normally at a later time, right click that account and select launch (normal) under the selected menu. If you want to use Gw2Launcher simply as an account manager, you may change the functionality to always launch accounts normally under settings > style > actions.
 
 ***
 
@@ -66,7 +74,7 @@ Gw2Launcher will automatically handle patching the client and each Local.dat fil
 
 #### "Download failed!"
 
-If an account is launched with an outdated Local.dat file, a "download failed!" message will be shown on the launcher. Right click this account and choose to update it under the selected menu, or you can choose "launch (normal)" if you plan to change any settings.
+If an account is launched with an outdated Local.dat file, a "download failed!" message will be shown on the launcher. To manually update it, right click the account > selected > update, or you can choose "launch (normal)" if you plan to change any settings.
 
 ***
 
