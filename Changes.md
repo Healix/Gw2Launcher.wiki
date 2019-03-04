@@ -1,3 +1,14 @@
+### March 4, 2019, Build 4582 | release 7
+
+##### Fixes
+- YoloMouse will now work with accounts using custom paths
+- The changelog will no longer show changes from older builds
+- The changelog will no longer be shown twice when updating
+
+
+***
+
+
 ### February 24, 2019, Build 4579 | release 6
 
 ##### UI
