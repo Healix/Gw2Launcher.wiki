@@ -30,4 +30,12 @@ To include all dat files in a folder and all of its sub folders:
 
 #### -pu -handle -pid 0 "AN-Mutex-Window-Guild Wars 2" 0
 
-Kills GW2's mutex if available, then exits.
+Searches all processes to kill the specified mutex, then exits.
+
+#### -pu -handle -n "Gw2-64" "AN-Mutex-Window-Guild Wars 2" 0
+
+Searches processes with the name "Gw2-64" to kill the specified mutex, then exits.
+
+#### -pu -handle -d "c:\\example" "AN-Mutex-Window-Guild Wars 2" 0
+
+Searches all processes under the folder "c:\example" to kill the specified mutex, then exits.
