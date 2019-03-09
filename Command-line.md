@@ -20,7 +20,15 @@ These options must occur first in the command line and in the specified order
 
 #### -update "path1" "path2" "etc"
 
-Updates the specified Local.dat files using Gw2Launcher. Paths can be a file, directory or include wildcards. Wildcards can be used in the file name (c:\\example\\\*.dat), or used as the last folder name to search in all subdirectories (c:\\example\\\*\\\*.dat).
+Updates the specified Local.dat files using Gw2Launcher. Paths can be a file, directory or include wildcards.
+
+To include all dat files in a folder:
+
+-update "c:\\example\\\*.dat"
+
+To include all dat files in a folder and all of its sub folders:
+
+-update "c:\\example\\\*\\*.dat"
 
 #### -pu -handle -pid 0 "AN-Mutex-Window-Guild Wars 2" 0
 
