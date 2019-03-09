@@ -1,3 +1,18 @@
+### March 8, 2019, Build 4674 | release 8
+
+##### Fixes
+- Fixed a display error when the dailies window was left-aligned
+- Fixed a bug where instances of Gw2Launcher would remain open when launching accounts using a shortcut with additional parameters
+- Fixed an error where GW2 could load with default graphics settings when sharing a GFXSettings.xml file
+- Improved scaling
+
+##### Command line
+- Specific Local.dat files can be updated using the option "-update [path1] [...]" where paths can be a file, directory or include wildcards such as "C:\\\*\\\*.dat"
+
+
+***
+
+
 ### March 4, 2019, Build 4582 | release 7
 
 ##### Fixes
