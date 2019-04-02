@@ -59,6 +59,8 @@ When multiple accounts are launched, CoherentUI is copied up to 2 times per laun
 
 **Note**: Each account will add roughly 14 MB to your Guild Wars 2 folder, rather than 50-100 MB to your cache folder. If you check this folder, you will notice copies of Gw2.dat and other files, but these are virtual files and don't actually take up any extra space, with the exception of some of the DLLs located in the bin folder.
 
+**Warning**: Placing custom DLLs in GW2's bin folder will not apply to accounts that have already been initialized. If you wanted to add or remove ArcDPS and have it apply to all accounts for example, simply delete the Gw2Launcher folder (found in your Guild Wars 2 folder) to re-initialize each account.
+
 ***
 
 ## Launching an account
