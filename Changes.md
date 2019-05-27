@@ -24,6 +24,7 @@
 - The "bring to front" option will no longer apply while updating
 - The account bar will no longer be shown after closing the settings when it was previously hidden
 - Local.dat files will now be verified after updating to help with manual modifications
+- Fixed a crash caused by custom window messages on 64-bit
 
 
 ***
