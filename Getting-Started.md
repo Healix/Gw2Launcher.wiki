@@ -22,14 +22,14 @@ Local.dat is the file that notably contains your email/password, so each account
 
 **Note**: If you've enabled Gw2Launcher to automatically enter your email/password, you can choose to use a shared Local.dat file, which will avoid the problem of having to update each one.
 
-To configure the Local.dat file to use, select the Local.dat tab and browse for one. You may choose to either use one from an existing account, an existing file or you can create a new one.
+To configure which Local.dat file to use, select the Local.dat tab and browse for one. You may choose to either use one from an existing account, an existing file or you can create a new one.
 
 **Note**: If you need to change any of the settings stored in Local.dat, the account must be launched in normal mode by right clicking the account and choosing "launch (normal)" under the selected menu.
 
 ### GFXSettings.xml
 GFXSettings.xml is the file that contains most of the available graphics settings.
 
-To configure the GFXSettings.xml file to use, select the Graphics under the Local.dat tab and browse for one. You may choose to either use one from an existing account, an existing file or you can create a new one. You may also modify the graphics settings here, or load one of the presets.
+To configure which GFXSettings.xml file to use, select Graphics under the Local.dat tab and browse for one. You may choose to either use one from an existing account, an existing file or you can create a new one. You may also modify the graphics settings here, or load one of the presets.
 
 ***
 
@@ -60,6 +60,12 @@ When multiple accounts are launched, CoherentUI is copied up to 2 times per laun
 **Note**: Each account will add roughly 14 MB to your Guild Wars 2 folder, rather than 50-100 MB to your cache folder. If you check this folder, you will notice copies of Gw2.dat and other files, but these are virtual files and don't actually take up any extra space, with the exception of some of the DLLs located in the bin folder.
 
 **Warning**: Placing custom DLLs in GW2's bin folder will not apply to accounts that have already been initialized. If you wanted to add or remove ArcDPS and have it apply to all accounts for example, simply delete the Gw2Launcher folder (found in your Guild Wars 2 folder) to re-initialize each account.
+
+#### Prevent using CoherentUI from the default bin folder
+A simpler option to prevent CoherentUI from crashing due to the simultaneous launching of multiple clients. This should only be enabled if localized account execution isn't.
+
+#### Allow Gw2Launcher to directly update Local.dat
+If you're using multiple Local.dat files, this option will greatly reduce the time it takes to update by only having GW2 update one of them, then copying the changes to all other Local.dat files. This option can be found under Settings > Tools > Local.dat.
 
 ***
 
