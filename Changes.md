@@ -1,3 +1,34 @@
+### May 26, 2019, Build 4785 | release 9
+
+##### Settings
+- A button to immediately close all accounts can be enabled under Settings > Style
+
+  ##### Launching (General)
+  - A new option has been added to prevent GW2 from launching CoherentUI from its own bin folder. Either this option, or "localized account execution" should be enabled to prevent CoherentUI from crashing when rapidly launching multiple accounts
+
+    ##### Localized accounts execution
+    - All folders under GW2's folder will now be included to help with addons that require additional files
+    - An additional option has been added to not include addons (unknowns) under GW2's folder
+
+  ##### Tools
+  - A new section for Local.dat has been added
+    ##### Local.dat
+    - Gw2Launcher is now capable of directly modifying Local.dat
+    - The time it takes to update multiple Local.dat files can now be greatly reduced by allowing Gw2Launcher to copy the patch between all the files, rather than GW2 patching each one individually
+    - The location of the gw2cache folder can now be saved (applies after updating), which should improve the loading time of the game, and primarily the BLTC 
+
+##### Dailies
+- Expansion requirements are now shown
+
+##### Fixes
+- The "bring to front" option will no longer apply while updating
+- The account bar will no longer be shown after closing the settings when it was previously hidden
+- Local.dat files will now be verified after updating to help with manual modifications
+
+
+***
+
+
 ### March 8, 2019, Build 4674 | release 8
 
 ##### Fixes
