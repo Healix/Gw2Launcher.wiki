@@ -1,3 +1,12 @@
+### August 24, 2019, Build 4805 | release 10
+
+##### Fixes
+- Updated network authorization to support site changes
+
+
+***
+
+
 ### May 26, 2019, Build 4785 | release 9
 
 ##### Settings
