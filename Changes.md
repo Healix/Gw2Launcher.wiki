@@ -1,3 +1,25 @@
+### March 31, 2020, Build 4842 | release 12
+
+##### Fixes
+- Fixed a bug preventing old temporary files from being deleted
+
+
+***
+
+
+### November 2, 2019, Build 4841 | release 11
+
+##### Settings
+- Added an option to darken the white window GW2 initially creates when starting the game, found under Settings > General > Windows
+
+##### Backups
+- Additional backups will now be created periodically when something has changed
+- Restoration will happen automatically if needed
+- Backups can be found under %appdata%/Gw2Launcher/backups
+
+***
+
+
 ### August 24, 2019, Build 4805 | release 10
 
 ##### Fixes
