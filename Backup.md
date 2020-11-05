@@ -1,6 +1,6 @@
 Gw2Launcher's data can be found under %appdata%/Gw2Launcher/. This folder should not be directly copied since it contains virtual files, which will be made real when copied. To make a copy of this folder, only copy the files directly within it and the files directly within the data folder.
 
-**Note:** Passwords are encrypted and will not be available when moving to a different user account.
+**Note:** By default, passwords cannot be moved to a different user account. To change this, change the encryption under the security options.
 
 #### Localized account execution
 
