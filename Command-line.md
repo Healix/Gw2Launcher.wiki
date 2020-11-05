@@ -10,13 +10,26 @@ Instructs Gw2Launcher to start minimized or hidden in the tray if enabled. This 
 
 Instructs Gw2Launcher to launch the account with the specified ID #, which can be found under the account's statistics. This option can be included multiple times to launch multiple accounts.
 
+#### -l:uid:#,#,...
+
+Instructs Gw2Launcher to launch the specified account IDs.
+
 **Note**: Any options other than the "-l:" options will be passed on to GW2
+
 
 ***
 
 ### Strict usage
 
 These options must occur first in the command line and in the specified order
+
+#### -quicklaunch
+
+Shows the popup version of the account bar to launch accounts.
+
+#### -totpcode
+
+Pastes the authenticator code for the account. If the active window isn't linked to an account, a menu to select one will be shown.
 
 #### -update "path1" "path2" "etc"
 
