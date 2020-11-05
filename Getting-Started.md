@@ -41,8 +41,6 @@ As an alternative, Gw2Launcher can now automatically enter your email/password i
 ***
 
 ### Two-factor authentication
-**Warning**: Launching several accounts at a time may cause the later ones to fail to login. Accounts with SMS are especially susceptible.
-
 Gw2Launcher has built-in support for using an authenticator, which can be used to automatically handle the authorization of your IP. These features can be configured under the security tab; account authorization is required. Note that network authorization must be additionally configured under the global settings to enable it.
 
 ***
@@ -66,6 +64,9 @@ A simpler option to prevent CoherentUI from crashing due to the simultaneous lau
 
 #### Allow Gw2Launcher to directly update Local.dat
 If you're using multiple Local.dat files, this option will greatly reduce the time it takes to update them by only having to update one, then copying the changes between them. This option can be found under Settings > Tools > Local.dat.
+
+#### Limiter
+If you're starting multiple accounts (5+) at a time without a break, you may notice some failing to login. This is due to the servers limiting how many requests you can make within a period of time, and once it is triggered, each additional request will double the time it takes to respond. Enable the limiter (settings > general > launching) to help against this.
 
 ***
 
