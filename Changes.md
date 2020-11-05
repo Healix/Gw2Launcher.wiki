@@ -1,3 +1,96 @@
+### November 5, 2020, Build 6427 | release 13
+
+##### General
+- Scaling is now enabled by default
+- A quick start helper will now be shown when starting Gw2Launcher with no accounts, or by using the option -quickstart
+- Creating shortcuts through the menu will now ask what type of shortcut to create when multiple accounts are selected (individual or all in one)
+- Shortcuts now support launching multiple accounts in a simpler format: -l:uid:1,2,3
+- Custom sorting can now be used in a list or grid format
+
+##### Paging and searching
+- Accounts can now be assigned to a page (or multiple pages) to limit the number of accounts displayed; the default page will display all accounts
+- The scroll wheel can be used while hovering the menu (open or closed) to quickly flip between pages
+- Accounts can be searched for by typing, pressing Ctrl+F, or using the menu
+
+##### Settings
+- Settings have been reorganized and split between Guild Wars 2 and 1
+- Added an option to enable support for showing accounts on the jump list (under General > Windows)
+- The version of Gw2Launcher is now displayed under the updates tab
+- Settings that support variables will now show them
+- Added an option to prevent Gw2Launcher from minimizing when clicking its taskbar button
+- Added an option to change the priority of Gw2Launcher
+  ##### Launching (General)
+  - Added an option to launch accounts in the background, behind other accounts
+  - Added an option to limit how quickly accounts can be started, which can be set to automatic or manually configured (note the server throttles how often you can login)
+  - Added an option to automatically relaunch an account after sitting on the launcher for a specified amount of time
+  ##### Security
+  - Password encryption can now be changed; by default, passwords are encrypted to the current user
+    ##### Network authorization
+    - You can now choose to remove all networks, which will require authorization on every login session
+    - When set to automatic, authorization will now be tested whenever there are no active sessions; previously it was limited to once every 10 minutes
+    - You can now choose to use Amazon to verify your IP, which will reduce the time it takes to login when authorization isn't necessary
+  ##### Style
+  - Fonts are now configured per label
+  - Colors can now be configured
+  - An icon can now be displayed, which by default will use the game's icon
+  - A background image can now be displayed, which will replace the default background and border
+  - Columns can now be manually configured
+  - A button to launch all (visible) accounts can now be shown
+    ##### Actions
+    - Added support for the middle mouse button, which by default will show the current authenticator code for the account (if available)
+  ##### Tools
+  - The account bar now supports a popup format by launching Gw2Launcher with the -quicklaunch option
+  - Notifications can now be shown when converting/renaming screenshots
+  - Added an option to paste the current authenticator code when holding right click while on the launcher; launching with -totpcode will also paste it, or show a menu to select which account to paste if called from a window that is not linked to an account
+
+##### Guild Wars 2
+- Added an option to change the mumble link name
+- Added an option to close the game or relaunch it when selecting logout within the game, which normally takes you back to the launcher
+  ##### Profile management
+  - A goal of Gw2Launcher was to never require anything and to not impact the default game. Due to the confusion of virtual files, which appear as real files but are essentially shortcuts, a new basic mode has been added
+  - Virtual mode (default) is how Gw2Launcher has worked since release, which contains each account within its own virtual user profile
+  - Basic mode (new) causes Gw2Launcher to take over the default path used by the game, allowing for all accounts to share it
+  ##### Localized execution
+  - Accounts can now be given either the full Guild Wars 2 folder, or just the bin folder
+  - You can now choose to synchronize all files when launching the game, ensuring addons are identical to those in the original folder
+
+##### Guild Wars 1
+- Added basic support for Guild Wars 1
+- Note that Guild Wars 1 does not support running multiple instances. To do so, each account will require its own copy of the game
+
+##### Asset server proxy
+- The port used can now be manually configured
+- Added an option to override your DNS, forcing GW2 to use the proxy (requires port 80); enabling this will cause GW2 to fail to connect while Gw2Launcher isn't running
+- Added support for using hostnames with the -assetsrv option, which overrides the IPs used by the proxy
+- Note the -assetsrv option has been broken/disabled since "Visions of the Past: Steel and Fire" released; overriding your DNS is currently required to use the proxy
+
+##### Accounts
+- Multiple accounts can now be edited at a time
+- Accounts can now be cloned
+- The email, password and authenticator key will now be hidden when opening the settings
+- Run after launching now supports starting individual programs, can delay starting until the launcher or game is loaded, and can close the the programs when the game does
+  ##### Editing multiple accounts
+  - When multiple accounts are selected, an option to edit all of them will appear in the menu, with the one currently selected acting as the master
+  - Only settings that have been selected will apply to all of the accounts being edited
+  - By default (most) settings will be automatically selected the first time they're modified; right click the toggle for more options
+  ##### Windowed mode
+  - The option to prevent resizing/moving windows will now additionally block the action; previously the action was simply cancelled or undone
+  - You can now additionally choose to block the minimize and close buttons from being clicked
+  - While configuring the window size/position, you can now choose which accounts to display regardless of whether they currently have windowed mode enabled
+  - The main window will now darken and display an arrow pointing at the window being configured
+    ##### Templates
+    - Added support for window templates, which can be accessed while configuring the window size/position
+    - A set of basic templates are included
+
+##### Fixes
+- Windows will now be properly positioned when the taskbar is on the top/left
+- Fixed a bug that could cause automatic logins to overlap with other accounts and become increasingly more likely to fail as more accounts were waiting to login
+- Tweaks to support Wine
+
+
+***
+
+
 ### March 31, 2020, Build 4842 | release 12
 
 ##### Fixes
