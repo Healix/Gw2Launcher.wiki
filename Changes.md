@@ -1,3 +1,12 @@
+### November 11, 2020, Build 6429
+
+##### Fixes
+- Fixed a problem that could cause the settings to fail to load after upgrading
+
+
+***
+
+
 ### November 5, 2020, Build 6427 | release 13
 
 ##### General
