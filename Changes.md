@@ -1,4 +1,4 @@
-### January 7, 2020, Build 6453
+### January 7, 2021, Build 6453
 
 ##### General
 - Added support for pinning; pinned accounts will be sorted to the front
