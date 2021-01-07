@@ -1,3 +1,18 @@
+### January 7, 2020, Build 6453
+
+##### General
+- Added support for pinning; pinned accounts will be sorted to the front
+
+##### Fixes
+- Fixed a bug causing the progress bar of the background patcher to stay visible
+- Fixed menu ordering when Gw2Launcher is set to top most
+- Fixed support for the -update option
+- Fixed a problem where some systems wouldn't detect launching to character select
+
+
+***
+
+
 ### November 11, 2020, Build 6429
 
 ##### Fixes
@@ -236,7 +251,7 @@ Launching
 ***
 
 
-### December 24, Build 4130 | release 5
+### December 24, 2018, Build 4130 | release 5
 
 ##### UI 
 - By default, clicking an active account will now focus its window, and holding left click will terminate it. These actions can be configured under Settings > Style >  Actions
