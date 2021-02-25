@@ -3,4 +3,4 @@ To enable the use of addons for each account, localized execution (Settings > Gu
 **Warning**: Some addons, such as d912pxy, use files stored in the main folder that can't be shared with other accounts. Localized execution set to full is required in this case, which mirrors the full Guild Wars 2 folder.
 
 #### Using the same addons for every account
-By default, addons stored in the original bin folder will be automatically copied to each account when the account's bin folder is created. Localized execution can also be configured to keep addons synchronized with the original folder.
+By default, addons stored in the original bin folder will be automatically copied to each account when the account's bin folder is created. Localized execution can also be configured to keep addons synchronized with the original folder, where any changes to the original will apply to all accounts.
