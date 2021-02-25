@@ -1,0 +1,3 @@
+To enable the use of addons for each account, localized execution (Settings > Guild Wars 2 > Management) must be enabled. This will give each account its own copy of the bin folder, allowing each one to be configured individually.
+
+**Warning**: Some addons, such as d912pxy, use files stored in the main folder that can't be shared with other accounts. Localized execution set to full is required, which mirrors the full Guild Wars 2 folder.
