@@ -1,3 +1,12 @@
+### September 21, 2021, Build 6500
+
+##### Fixes
+- Added support for DX11
+
+
+***
+
+
 ### January 7, 2021, Build 6453
 
 ##### General
