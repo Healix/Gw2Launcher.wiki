@@ -1,7 +1,19 @@
+### September 24, 2021, Build 6511
+
+##### General
+- Added -dx9 and -dx11 to the list of arguments under launch options
+- Added a DX11 toggle under Local.dat > Graphics (this is the same as using -dx11)
+- Added a tool to check if accounts with active game windows are using DX11 (right click > Tools > Guild Wars 2)
+- Added a note to network authorization that it has been disabled by ArenaNet
+
+
+***
+
+
 ### September 21, 2021, Build 6500
 
 ##### Fixes
-- Added support for DX11
+- Fixed incompatibility with DX11 windows
 
 
 ***
