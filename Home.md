@@ -1,5 +1,5 @@
 ## Installation
-Simply download the [64-bit](https://github.com/Healix/Gw2Launcher/blob/master/Gw2Launcher/bin64/Release/Gw2Launcher.exe?raw=true) or [32-bit](https://github.com/Healix/Gw2Launcher/blob/master/Gw2Launcher/bin/Release/Gw2Launcher.exe?raw=true) version and place the executable wherever you'd like. This program does not need to be installed. Note that the 64-bit executable is required if running GW2 in 64-bit.
+Simply [download](https://github.com/Healix/Gw2Launcher/blob/master/Gw2Launcher/bin64/Release/Gw2Launcher.exe?raw=true) (64-bit) and place the executable wherever you'd like it (Gw2Launcher does not need to be installed).
 
 ## Basics
 * [Getting Started](https://github.com/Healix/Gw2Launcher/wiki/Getting-Started)
