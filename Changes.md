@@ -1,4 +1,94 @@
-### September 24, 2021, Build 6511
+### January 1, 2023, Build 7075 | release 17
+
+##### Beta
+- Options in the beta version have been reset:
+- DX loading priority (Settings > Guild Wars 2) was set to high
+- DX timeout (Settings > General > Launching) was set to 30s
+- Forced taskbar grouping (Settings > General > Windows)
+- Usage of -provider Steam will be automatically converted to an account setting
+
+##### General
+- Added a language option to dailies
+- Local.dat or Gw2.dat not being fully patched due to updating GW2 outside of Gw2Launcher  will now be automatically handled
+- Removed network authorization, which was previously disabled in 2021
+- Improved top most window handling
+- Disable automatic launches and disable run after will now saved
+- Added an option to hide GW2 while loading character select (Settings > General > Launching), compared to the other option to darken the window
+- Added an option to track the daily login day for accounts (displaying the icon can be configured under the style settings)
+- Added an option to change the priority of GW2 while loading character select
+- Added an option to close GW2 if it takes too long to load character select
+- Added an option to force taskbar grouping
+
+##### Tweaks
+- Added the ability to modify how automatic logins work and how CoherentUI is detected under Settings > Guild Wars 2 > Tweaks
+
+##### Daily login
+- Added support for tracking via MumbleLink
+- The login indicator will now show until a character is loaded
+- For best result when running several accounts simultaneously, "mumble link name" should be enabled under Settings > Guild Wars 2
+- Usage of MumbleLink can be disabled under Settings > Guild Wars 2 > Tweaks
+
+##### CoherentUI
+- Improved CoherentUI detection
+- Fixed problems caused by the change in files used by CoherentUI
+
+##### Steam
+- Added support for launching Steam accounts
+- Added support for launching an account through Steam itself, allowing for either ArenaNet or Steam accounts to run through Steam
+- Steam can be configured under Settings > Guild Wars 2 > Steam
+- A secondary path to Gw2-64.exe can be configured for Steam if needed, however Gw2Launcher will not automatically patch this copy
+
+##### Automatic logins
+- -autologin will now be handled by Gw2Launcher due it becoming unreliable
+- Fixed a problem that could cause links to be clicked that was caused by GW2 changing its scaling after showing the launcher
+- The authenticator code can now be automatically entered and remembered (Edit > Security). Note this relies on CoherentUI, so it will stop working when ArenaNet switches to CEF
+Localized execution
+- Localized execution now has inclusions/exclusions for cases when only a few accounts need it
+
+##### Window templates
+- Windows templates can be created to configure where windows will appear and what options they will use
+- When active, windowed accounts will automatically fill in the template, rather than using their own settings
+
+##### Run after
+- Added the option to run before launching, after loading a character and manually
+- Programs can now be manually started or exited by right clicking an account > Selected > Run...
+
+##### Style
+- Added a button to toggle the account bar
+- Added a button to toggle window templates
+- Added a button to minimize/restore all accounts
+- Added an option to show daily login reward icons
+- Added an option to disable shadows
+- Added options to customize offsets, heights and spacing of account buttons
+- Added options to disable typing to search and switching pages
+  ##### Colors
+  - Colors can now be configured for the main UI under the style settings or by right clicking any account > Tools > Colors
+  - Added a dark color preset
+
+##### Network tracking
+- Added the ability to track network changes under Settings > Security
+- Note this is unrelated to GW2's authentication and is for cases where you don't want to login from certain IPs
+
+##### Hotkeys
+- Added the ability to create hotkeys under Settings > General > Hotkeys
+
+##### Backup
+- Accounts can now be exported or import under Settings > Backup
+- A backup of all settings, including Local.dat and GFXSettings.xml files, can be created or restored
+
+##### Fixes
+- Fixed a bug that would cause a launch to fail when -dx11/9 was used with empty launch options
+- Fixed a problem that could cause the automatic limiter to reset early
+- Fixed a problem with the asset proxy that would cause GW2 to show connection errors
+- Fixed a problem that caused the background downloader to download random files caused by the Steam release
+- Fixed the ability for Gw2Launcher to check for updates due to a change in https
+
+
+
+***
+
+
+### September 24, 2021, Build 6511 | release 16
 
 ##### General
 - Added -dx9 and -dx11 to the list of arguments under launch options
@@ -10,7 +100,7 @@
 ***
 
 
-### September 21, 2021, Build 6500
+### September 21, 2021, Build 6500 | release 15
 
 ##### Fixes
 - Fixed incompatibility with DX11 windows
@@ -19,7 +109,7 @@
 ***
 
 
-### January 7, 2021, Build 6453
+### January 7, 2021, Build 6453 | release 14
 
 ##### General
 - Added support for pinning; pinned accounts will be sorted to the front
