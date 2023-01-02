@@ -12,7 +12,7 @@
 - Local.dat or Gw2.dat not being fully patched due to updating GW2 outside of Gw2Launcher  will now be automatically handled
 - Removed network authorization, which was previously disabled in 2021
 - Improved top most window handling
-- Disable automatic launches and disable run after will now saved
+- Disable automatic launches and disable run after will now be saved
 - Added an option to hide GW2 while loading character select (Settings > General > Launching), compared to the other option to darken the window
 - Added an option to track the daily login day for accounts (displaying the icon can be configured under the style settings)
 - Added an option to change the priority of GW2 while loading character select
@@ -42,7 +42,8 @@
 - -autologin will now be handled by Gw2Launcher due it becoming unreliable
 - Fixed a problem that could cause links to be clicked that was caused by GW2 changing its scaling after showing the launcher
 - The authenticator code can now be automatically entered and remembered (Edit > Security). Note this relies on CoherentUI, so it will stop working when ArenaNet switches to CEF
-Localized execution
+
+##### Localized execution
 - Localized execution now has inclusions/exclusions for cases when only a few accounts need it
 
 ##### Window templates
