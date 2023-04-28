@@ -1,4 +1,30 @@
-### January 1, 2023, Build 7075 | release 17
+### April 28, 2023 - build 7089 - release 18
+
+#### CEF
+- Added support for CEF
+- Changed how the clipboard is used and added a delay when using the clipboard for logins due a bug in CEF that causes other programs to freeze for 5s while CEF blocks the clipboard
+- Authenticator entry is currently not supported for CEF
+
+#### General
+- Added %email% variable (uses the email under the account's security settings)
+- Added an option to close to the system tray
+
+#### Style
+- Added options to hide the close and minimize buttons
+- Added an option to show a button that will launch all visible accounts showing the daily login indicator
+- Added "none" to the actions supported for inactive accounts
+
+#### Fixes
+- Fixed support for launches that immediately exit, such as when GW2 is already running outside of Gw2Launcher
+- Fixed a bug that prevented enabling automatic logins for GW1
+- Fixed a file handle leak when using the option to hide the initial window
+- Fixed daily filters to be based on the daily login instead of last used date
+
+
+***
+
+
+### January 1, 2023 - build 7075 - release 17
 
 ##### Beta
 - Options in the beta version have been reset:
@@ -85,11 +111,10 @@
 - Fixed the ability for Gw2Launcher to check for updates due to a change in https
 
 
-
 ***
 
 
-### September 24, 2021, Build 6511 | release 16
+### September 24, 2021 - build 6511 - release 16
 
 ##### General
 - Added -dx9 and -dx11 to the list of arguments under launch options
@@ -101,7 +126,7 @@
 ***
 
 
-### September 21, 2021, Build 6500 | release 15
+### September 21, 2021 - build 6500 - release 15
 
 ##### Fixes
 - Fixed incompatibility with DX11 windows
@@ -110,7 +135,7 @@
 ***
 
 
-### January 7, 2021, Build 6453 | release 14
+### January 7, 2021 - build 6453 - release 14
 
 ##### General
 - Added support for pinning; pinned accounts will be sorted to the front
@@ -134,7 +159,7 @@
 ***
 
 
-### November 5, 2020, Build 6427 | release 13
+### November 5, 2020 - build 6427 - release 13
 
 ##### General
 - Scaling is now enabled by default
@@ -227,7 +252,7 @@
 ***
 
 
-### March 31, 2020, Build 4842 | release 12
+### March 31, 2020 - build 4842 - release 12
 
 ##### Fixes
 - Fixed a bug preventing old temporary files from being deleted
@@ -236,7 +261,7 @@
 ***
 
 
-### November 2, 2019, Build 4841 | release 11
+### November 2, 2019 - build 4841 - release 11
 
 ##### Settings
 - Added an option to darken the white window GW2 initially creates when starting the game, found under Settings > General > Windows
@@ -249,7 +274,7 @@
 ***
 
 
-### August 24, 2019, Build 4805 | release 10
+### August 24, 2019 - build 4805 - release 10
 
 ##### Fixes
 - Updated network authorization to support site changes
@@ -258,7 +283,7 @@
 ***
 
 
-### May 26, 2019, Build 4785 | release 9
+### May 26, 2019 - build 4785 - release 9
 
 ##### Settings
 - A button to immediately close all accounts can be enabled under Settings > Style
@@ -291,7 +316,7 @@
 ***
 
 
-### March 8, 2019, Build 4674 | release 8
+### March 8, 2019 - build 4674 - release 8
 
 ##### Fixes
 - Fixed a display error when the dailies window was left-aligned
@@ -306,7 +331,7 @@
 ***
 
 
-### March 4, 2019, Build 4582 | release 7
+### March 4, 2019 - build 4582 - release 7
 
 ##### Fixes
 - YoloMouse will now work with accounts using custom paths
@@ -317,7 +342,7 @@
 ***
 
 
-### February 24, 2019, Build 4579 | release 6
+### February 24, 2019 - build 4579 - release 6
 
 ##### UI
 - The icon for Gw2Launcher has been changed to prevent confusing it and GW2
@@ -363,7 +388,7 @@ Launching
 ***
 
 
-### December 24, 2018, Build 4130 | release 5
+### December 24, 2018 - build 4130 - release 5
 
 ##### UI 
 - By default, clicking an active account will now focus its window, and holding left click will terminate it. These actions can be configured under Settings > Style >  Actions
