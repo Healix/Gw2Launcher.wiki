@@ -1,5 +1,8 @@
 ### April 28, 2023 - build 7089 - release 18
 
+#### .NET
+- Version changed to 4.7.2
+
 #### CEF
 - Added support for CEF
 - Changed how the clipboard is used and added a delay when using the clipboard for logins due a bug in CEF that causes other programs to freeze for 5s while CEF blocks the clipboard
