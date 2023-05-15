@@ -1,3 +1,18 @@
+### May 15, 2023 - build 7195 - release 19
+
+#### Automatic logins
+- Added support for CEF authenticator entry
+- Reduced CPU usage while multiple accounts were waiting to login
+- Other programs monitoring the clipboard should no longer interfere with logins
+
+#### Asset proxy
+- Various alternative patch servers will now be used when corrupted files are detected from the default patch server
+- Added an option to disable caching
+
+
+***
+
+
 ### April 28, 2023 - build 7089 - release 18
 
 #### .NET
