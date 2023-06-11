@@ -1,11 +1,33 @@
+### June 11, 2023 - build 7254 - release 20
+
+##### General
+- Removed the option to prioritize CoherentUI
+- Added an option to change the priority and affinity of the browser (CEF/CoherentUI)
+- Searching will now include the displayed daily login reward (searching for 28 will show accounts displaying the 28th day)
+
+##### Management
+- Added an option to rename CefHost.exe on launch to prevent GW2 from creating multiple copies of CEF
+- Added an option to delete cache files when an account exits
+
+  ##### Localized execution
+  - Added support for CEF no longer allowing shared access to CefHost.exe
+
+##### Style
+- Added an option to display the rarity for the daily login reward
+- Added colors used by the daily login reward icon to the color settings
+
+
+***
+
+
 ### May 15, 2023 - build 7195 - release 19
 
-#### Automatic logins
+##### Automatic logins
 - Added support for CEF authenticator entry
 - Reduced CPU usage while multiple accounts were waiting to login
 - Other programs monitoring the clipboard should no longer interfere with logins
 
-#### Asset proxy
+##### Asset proxy
 - Various alternative patch servers will now be used when corrupted files are detected from the default patch server
 - Added an option to disable caching
 
@@ -15,24 +37,24 @@
 
 ### April 28, 2023 - build 7089 - release 18
 
-#### .NET
+##### .NET
 - Version changed to 4.7.2
 
-#### CEF
+##### CEF
 - Added support for CEF
 - Changed how the clipboard is used and added a delay when using the clipboard for logins due a bug in CEF that causes other programs to freeze for 5s while CEF blocks the clipboard
 - Authenticator entry is currently not supported for CEF
 
-#### General
+##### General
 - Added %email% variable (uses the email under the account's security settings)
 - Added an option to close to the system tray
 
-#### Style
+##### Style
 - Added options to hide the close and minimize buttons
 - Added an option to show a button that will launch all visible accounts showing the daily login indicator
 - Added "none" to the actions supported for inactive accounts
 
-#### Fixes
+##### Fixes
 - Fixed support for launches that immediately exit, such as when GW2 is already running outside of Gw2Launcher
 - Fixed a bug that prevented enabling automatic logins for GW1
 - Fixed a file handle leak when using the option to hide the initial window
