@@ -22,4 +22,4 @@ Although Gw2Launcher has been around for a lot longer and offers many advanced f
 
 #### You wanted to donate?
 
-If you really want to, there's [<u>PayPal</u>](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=624K2R96F9HFY&source=url).
+PayPal (unavailable)
